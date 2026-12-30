@@ -1,0 +1,22 @@
+[package]
+name = "osh-vcfeval"
+version = "1.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT OR Apache-2.0"
+authors = ["4Humanity.ai / ZimaBlueAI <osh@4humanity.ai>"]
+description = "Zero-dependency pure safe Rust diploid haplotype-equivalence VCF evaluator (RTG vcfeval compatible)"
+repository = "https://github.com/4Humanity-AI/osh-vcfeval"
+homepage = "https://github.com/4Humanity-AI/osh-vcfeval"
+documentation = "https://github.com/4Humanity-AI/osh-vcfeval#readme"
+readme = "README.md"
+keywords = ["bioinformatics", "genomics", "vcf", "vcfeval", "giab"]
+categories = ["science::bioinformatics", "command-line-utilities"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

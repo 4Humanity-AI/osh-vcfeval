@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use osh-vcfeval in your research or benchmarking pipeline, please cite it using the metadata below."
+title: "osh-vcfeval: Zero-Dependency Safe Rust Diploid Variant Evaluation and Sensitivity of Germline Callset Rankings"
+version: 1.1.0
+date-released: 2026-12-30
+license:
+  - MIT
+  - Apache-2.0
+repository-code: "https://github.com/4Humanity-AI/osh-vcfeval"
+authors:
+  - family-names: "Feng"
+    given-names: "Binxiao"
+    orcid: "https://orcid.org/0000-0002-9975-9126"
+    affiliation: "ZimaBlueAI Intelligent Technology Co., Ltd.; Open Science for Humanity (OSH)"
+  - family-names: "Wu"
+    given-names: "Xiaomeng"
+    affiliation: "ZimaBlueAI Intelligent Technology Co., Ltd."
